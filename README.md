@@ -8,6 +8,8 @@ The system supports secure user authentication, role-based authorization and ful
 ## 1. Project Name & Live URL
 
 - **Project Name:** Vehicle Rental System
+- **Live URL:** https://vehicle-rental-system-drab-nine.vercel.app
+- **GitHub:** https://github.com/Ani-knot/Vehicle_Rental_System
 
 ---
 

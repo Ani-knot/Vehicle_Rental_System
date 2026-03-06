@@ -3,6 +3,10 @@ import config from "./config";
 
 const port = config.port;
 
-app.listen(port, () => {
-  console.log(`Server is Running on port ${port}`);
-});
+if (process.env.NODE_ENV !== "production") {
+  app.listen(port, () => {
+    console.log(`Server is Running on port ${port}`);
+  });
+}
+
+export default app;
